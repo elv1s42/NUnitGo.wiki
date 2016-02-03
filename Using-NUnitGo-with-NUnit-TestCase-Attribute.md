@@ -10,7 +10,8 @@
 [NunitGoAction]
 public void ParamTest(string input, int expected, string guid)
 {
-    NunitGoActionAttribute.TestGuid = new Guid(guid); //each test will have it's own Guid
+    //Each test must have it's own Guid:
+    NunitGoActionAttribute.TestGuid = new Guid(guid); 
     
     //Test method body:
     
