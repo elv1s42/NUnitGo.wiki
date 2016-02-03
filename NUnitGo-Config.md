@@ -57,13 +57,24 @@ Here is the example of XML config file:
 </NunitGoConfiguration>
 ```
 
-**LocalOutputPath** - path for saving report;
-**TakeScreenshotAfterTestFailed** - if `true`, NUnitGo will take screenshots for unsuccessful tests;
-**GenerateReport** - if `true`, NUnitGo will generate HTML report;
-**SendEmails** - if `true`, NUnitGo will send emails for all subscriptions;
-**AddLinksInsideEmail** - if `true`, NUnitGo will add links for all tests inside Emails;
-**ServerLink** - link to server address of HTML report;
-**Subscriptions** - list of *Subscription*:
-* **Name** - this name is used inside `Subscription` attribute;
+**LocalOutputPath** - path for saving report;   
+**TakeScreenshotAfterTestFailed** - if `true`, NUnitGo will take screenshots for unsuccessful tests;   
+**GenerateReport** - if `true`, NUnitGo will generate HTML report;   
+**SendEmails** - if `true`, NUnitGo will send emails for all subscriptions;   
+**AddLinksInsideEmail** - if `true`, NUnitGo will add links for all tests inside Emails;   
+**ServerLink** - link to server address of HTML report;   
+
+**Subscriptions** - list of *Subscription*:   
+* **Name** - this name is used inside `Subscription` attribute;   
+* **TargetEmails** - list of Emails of subscription;   
+   
+**SingleTestSubscriptions** - list of *SingleTestSubscription*:
+* **TestGuid** - Guid of the test;
 * **TargetEmails** - list of Emails of subscription;
 
+**SmtpHost** - email server address;   
+**SmtpPort** - email port number;   
+**EnableSsl** - enable/disable ssl;   
+
+
+**SendFromList** - list of Email addresses from which emails will be send.
