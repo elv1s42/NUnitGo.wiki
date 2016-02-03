@@ -1,10 +1,7 @@
 Welcome to the NUnitGo wiki.
 
+NUnitGo is a library which uses custom NUnit attributes to generate NUnit 3.0 HTML report with screenshots. Report is generated after each test. This attributes are useful for UI-Tests.
 
-##  Installation
+Current version doesn't support parallel test run, please use NUnit console command with **--agents=1** parameter.
 
-To install NUnitGo, run the following command in the [Package Manager Console](http://docs.nuget.org/docs/start-here/using-the-package-manager-console) 
 
-     PM> Install-Package NUnitGo
-
-or download [latest release](https://github.com/elv1s42/NUnitGo/releases)
