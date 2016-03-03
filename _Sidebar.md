@@ -8,4 +8,5 @@
 * **[SingleTestSubscription Attribute](https://github.com/elv1s42/NUnitGo/wiki/SingleTestSubscription-Attribute)**
 * **[Subscription Attribute](https://github.com/elv1s42/NUnitGo/wiki/Subscription-Attribute)**
 
+**[Test Events](https://github.com/elv1s42/NUnitGo/wiki/Test-Events)**  
 **[Configuration](https://github.com/elv1s42/NUnitGo/wiki/NUnitGo-Config)**  
