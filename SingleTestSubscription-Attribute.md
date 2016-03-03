@@ -1,7 +1,22 @@
-SingleTestSubscription Attribute is used to receive Emails about test result. This Attribute doesn't allow multiple usage.
-There are two ways to use this attribute.
+`SingleTestSubscription` attribute is used to receive Emails about test result. This attribute doesn't allow multiple usage.
+There are three ways to use this attribute.
 
-First way is to add SingleTestSubscription Attribute, then NUnitGo will find target emails inside Config file (by test Guid)
+First way is to add `SingleTestSubscription` attribute with any number of email strings. Example:
+
+```csharp
+[TestFixture]
+public class TestClass1
+{
+    [Test, NunitGoAction]
+    [SingleTestSubsciption("tester1@test.test", "tester2@test.test")]
+    public void SimpleTest()
+    {
+        Assert.AreEqual(1, 1);
+    }
+}
+```
+
+Second way is to add `SingleTestSubscription` attribute, then NUnitGo will find target emails inside Config file (by test Guid)
 
 ```csharp
 [TestFixture]
@@ -16,7 +31,7 @@ public class TestClass1
 }
 ```
 
-Second way is to specify subscription details inside XML file, then Email addresses are taken from subscription XML file. Example:
+Third way is to specify subscription details inside XML file, then Email addresses are taken from subscription XML file. Example:
 
 ```csharp
 [TestFixture]
