@@ -1,0 +1,1 @@
+Test events are used to save some action's duration during the test run.
