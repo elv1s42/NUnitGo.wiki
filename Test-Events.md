@@ -1,1 +1,1 @@
-Test events are used to save some action's duration during the test run.
+Test events are used to save some action's duration during the test run and then display in test run HTML report.
