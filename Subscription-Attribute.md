@@ -1,7 +1,7 @@
-Subscription Attribute is used to receive Emails about test results. This Attribute allows multiple usage (one test can be connected with several suscriptions).
+`Subscription` attribute is used to receive Emails about test results. This attribute allows multiple usage (one test can be connected with several suscriptions).
 There are three ways to use this attribute.
 
-First way is to specify Subscription with any number of email strings. Example:
+First way is to specify `Subscription` with any number of email strings. Example:
 
 ```csharp
 [TestFixture]
@@ -15,7 +15,7 @@ public class TestClass1
     }
 }
 ```
-Second way is to specify Subscription name, then NUnitGo will send Emails with result for all tests with this attribute. Email addresses are taken from Config file. Example:
+Second way is to specify `Subscription` name, then NUnitGo will send Emails with result for all tests with this attribute. Email addresses are taken from Config file. Example:
 
 ```csharp
 [TestFixture]
@@ -30,7 +30,7 @@ public class TestClass1
 }
 ```
 
-Third way is to specify Subscription details inside XML file, then NUnitGo will send Emails with test result for all tests with this attribute. Email addresses are taken from subscription XML file. Example:
+Third way is to specify `Subscription` details inside XML file, then NUnitGo will send Emails with test result for all tests with this attribute. Email addresses are taken from subscription XML file. Example:
 
 ```csharp
 [TestFixture]
