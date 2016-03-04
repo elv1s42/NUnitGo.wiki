@@ -45,6 +45,16 @@ Here is the example of XML config file:
       </TargetEmails>
     </SingleTestSubscription>
   </SingleTestSubscriptions>
+  <EventDurationSubscriptions>
+    <EventDurationSubscription>
+      <Name>EventDurationSubscription1</Name>
+      <TargetEmails>
+        <Address>
+          <Email>tester2@test.test</Email>
+        </Address>
+      </TargetEmails>
+    </EventDurationSubscription>
+  </EventDurationSubscriptions>
   <SmtpHost>smtp.gmail.com</SmtpHost>
   <SmtpPort>587</SmtpPort>
   <EnableSsl>false</EnableSsl>
