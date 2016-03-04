@@ -2,7 +2,7 @@
 **[Installation](https://github.com/elv1s42/NUnitGo/wiki/Installation)**   
 **Usage**   
 * **[Using NUnitGo with NUnit Test Attribute](https://github.com/elv1s42/NUnitGo/wiki/Using-NUnitGo-with-NUnit-Test-Attribute)**
-* **[TestCase Attribute](https://github.com/elv1s42/NUnitGo/wiki/Using-NUnitGo-with-NUnit-TestCase-Attribute)**
+* **[Using NUnitGo with NUnit TestCase Attribute](https://github.com/elv1s42/NUnitGo/wiki/Using-NUnitGo-with-NUnit-TestCase-Attribute)**
   
 **Subscriptions**   
 * **[SingleTestSubscription Attribute](https://github.com/elv1s42/NUnitGo/wiki/SingleTestSubscription-Attribute)**
