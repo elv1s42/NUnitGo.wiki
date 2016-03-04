@@ -3,7 +3,7 @@
 **Usage**   
 * **[Using NUnitGo with NUnit Test Attribute](https://github.com/elv1s42/NUnitGo/wiki/Using-NUnitGo-with-NUnit-Test-Attribute)**
 * **[Using NUnitGo with NUnit TestCase Attribute](https://github.com/elv1s42/NUnitGo/wiki/Using-NUnitGo-with-NUnit-TestCase-Attribute)**
-  https://github.com/elv1s42/NUnitGo/wiki/EventDurationSubscription-Attribute
+
 **Subscriptions**   
 * **[SingleTestSubscription Attribute](https://github.com/elv1s42/NUnitGo/wiki/SingleTestSubscription-Attribute)**
 * **[Subscription Attribute](https://github.com/elv1s42/NUnitGo/wiki/Subscription-Attribute)**
