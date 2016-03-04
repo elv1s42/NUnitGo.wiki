@@ -1,7 +1,7 @@
  
 #### Using NUnitGo with NUnit **TestCase** Attribute.
 
-*NunitGoAction* Attribute does not support multiple usage, so you need to pass Guid string as TestCase argument:
+`NunitGoAction` attribute does not support multiple usage, so you need to pass Guid string as `TestCase` argument:
 
 ```csharp
 [TestCase("0", 1, "11111111-1111-1111-1111-111111111121")]
