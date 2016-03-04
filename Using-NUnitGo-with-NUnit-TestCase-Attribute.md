@@ -11,7 +11,7 @@
 public void ParamTest(string input, int expected, string guid)
 {
     //Each test must have it's own Guid:
-    NunitGoActionAttribute.TestGuid = new Guid(guid); 
+    NunitGo.SetTestGuid(guid);
     
     //Test method body:
     
