@@ -9,4 +9,5 @@
 * **[Subscription Attribute](https://github.com/elv1s42/NUnitGo/wiki/Subscription-Attribute)**
 
 **[Test Events](https://github.com/elv1s42/NUnitGo/wiki/Test-Events)**  
+**[Test History](https://github.com/elv1s42/NUnitGo/wiki/Test-History)**  
 **[Configuration](https://github.com/elv1s42/NUnitGo/wiki/NUnitGo-Config)**  
