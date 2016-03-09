@@ -2,4 +2,4 @@ To install NUnitGo, run the following command in the [Package Manager Console](h
 
     PM> Install-Package NUnitGo
 
-or download [latest release](https://github.com/elv1s42/NUnitGo/releases)
+and put *NUnitGoConfig.xml* near with *NunitGoCore.dll* just or download [latest release](https://github.com/elv1s42/NUnitGo/releases)
