@@ -84,7 +84,7 @@ Here is the example of XML config file:
 * **TargetEmails** - list of Emails of subscription;   
   
 **TestHistoryDaysLength** - if some test information is older than `TestHistoryDaysLength` days, it will be deleted;   
-**MaxTestVersionsNumber** - if test versions number is more than 'MaxTestVersionsNumber', all old versions will be deleted;   
+**MaxTestVersionsNumber** - if test versions number is more than `MaxTestVersionsNumber`, all old versions will be deleted;   
 
 **SmtpHost** - email server address;   
 **SmtpPort** - email port number;   
