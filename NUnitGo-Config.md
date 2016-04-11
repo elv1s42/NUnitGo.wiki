@@ -64,6 +64,8 @@ Here is the example of XML config file:
       <Name>Autotests</Name>
     </Address>
   </SendFromList>
+  <TestHistoryDaysLength>5</TestHistoryDaysLength>
+  <MaxTestVersionsNumber>10</MaxTestVersionsNumber>
 </NunitGoConfiguration>
 ```
 
@@ -81,6 +83,9 @@ Here is the example of XML config file:
 * **TestGuid** - Guid of the test;
 * **TargetEmails** - list of Emails of subscription;   
   
+**TestHistoryDaysLength** - if some test information is older than `TestHistoryDaysLength` days, it will be deleted;   
+**MaxTestVersionsNumber** - if test versions number is more than 'MaxTestVersionsNumber', all old versions will be deleted;   
+
 **SmtpHost** - email server address;   
 **SmtpPort** - email port number;   
 **EnableSsl** - enable/disable ssl;    
