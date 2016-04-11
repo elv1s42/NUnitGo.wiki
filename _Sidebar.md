@@ -10,5 +10,6 @@
 * **[EventDurationSubscription Attribute](https://github.com/elv1s42/NUnitGo/wiki/EventDurationSubscription-Attribute)**
 
 **[Test Events](https://github.com/elv1s42/NUnitGo/wiki/Test-Events)**  
+**[Test Remarks](https://github.com/elv1s42/NUnitGo/wiki/Test-Remarks)**  
 **[Test History](https://github.com/elv1s42/NUnitGo/wiki/Test-History)**  
 **[Configuration](https://github.com/elv1s42/NUnitGo/wiki/NUnitGo-Config)**  
